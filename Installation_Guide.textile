@@ -68,7 +68,7 @@ p(. and link the executables and all python scripts into @/wardrobe/bin/@
 
 h3. Step 3 - Configure Apache
 
-p(. Install script makes all necessary changes to apache. To tune them or troubleshoot read [[Apache_settings#Post install| Apache Config]]
+p(. Install script makes all necessary changes to apache. To tune them or troubleshoot read [[Apache Config|Apache_settings#Post install]]
 
 h2. Configuration
 
