@@ -1,5 +1,3 @@
-{{>toc}}
-
 h1. Installation Requirements
 
 p(. You have to install this packages either on Linux (OpenSUSE 13.xx) or MacOS X (10.10 with "homebrew":http://brew.sh). All the executables have to be in the system @$PATH@ (/usr/local/bin is ok).
