@@ -150,10 +150,10 @@ h2. Install SSL Certificate
 p(. SSL Certificate is not required for correct BioWardrobe work. It is recommended to all of you who are interested in encrypted connection between server and end user's browser to take a look into this *free* book: 
 
 !https://www.feistyduck.com/library/openssl%2dcookbook/online/book-cover.png!:https://www.feistyduck.com/library/openssl%2dcookbook/online/
+ 
+bq. This book is intended primarily for OpenSSL users who need to perform routine tasks of key and certificate generation and configure programs that rely on OpenSSL for SSL/TLS functionality. The majority of the Internet is powered by open source products, and virtually all of those projects rely on OpenSSL. Apache httpd has long been a favorite, but it’s now being pursued by nginx, which is increasingly gaining in popularity. And, even in the Java camp, Apache Tomcat performs better when coupled with OpenSSL, replacing the native Java implementation of SSL/TLS.
 
-> This book is intended primarily for OpenSSL users who need to perform routine tasks of key and certificate generation and configure programs that rely on OpenSSL for SSL/TLS functionality. The majority of the Internet is powered by open source products, and virtually all of those projects rely on OpenSSL. Apache httpd has long been a favorite, but it’s now being pursued by nginx, which is increasingly gaining in popularity. And, even in the Java camp, Apache Tomcat performs better when coupled with OpenSSL, replacing the native Java implementation of SSL/TLS.
-
-* To make a trustable signed certificate use https://www.startssl.com
+* To make a trustable signed certificate use https://letsencrypt.org/
 * Self Signed SSL Certificate
 ** http://www.freebsdmadeeasy.com/tutorials/web-server/apache-ssl-certs.php 
 ** Intermediate certificate https://jamielinux.com/articles/2013/08/create-an-intermediate-certificate-authority/
