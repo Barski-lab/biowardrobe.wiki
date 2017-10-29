@@ -17,7 +17,7 @@ p. &nbsp;
 
 h2. Documentation
 
-* [[Installing BioWardrobe|Installation_Guide]]
+* [[Installing BioWardrobe]]
 * [[Administration_Guide|Administration Guide]]
 * [[User_Guide|User Guide]]
 * [[Developer_Guide|Developer Guide]]
