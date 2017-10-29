@@ -19,7 +19,7 @@ h3. Supported database back-ends
 
 h3. Libraries/tools requirements
 
-p(. List of required libraries and packages that need to be installed before installing BioWardrobe: [[Installation_Requirements| Requirements]]. 
+p(. List of required libraries and packages that need to be installed before installing BioWardrobe: [[Requirements|Installation_Requirements]]. 
 
 h2. Installation steps
 
@@ -72,7 +72,7 @@ p(. Install script makes all necessary changes to apache. To tune them or troubl
 
 h2. Configuration
 
-* [[Wardrobe_Preferences|Wardrobe Settings]]
-* [[Apache_Settings|Apache Settings]]
-* [[PHP_Settings|PHP Settings]]
-* [[HOWTO_Add_new_genome|How to add new genome]]
+* [[Wardrobe Settings|Wardrobe_Preferences]]
+* [[Apache Settings|Apache_Settings]]
+* [[PHP Settings|PHP_Settings]]
+* [[How to add new genome|HOWTO_Add_new_genome]]
