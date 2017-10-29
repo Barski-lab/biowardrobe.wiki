@@ -1,0 +1,71 @@
+!<{width:200px;height:200px}.Logo2.png!
+
+p. &nbsp;
+
+p(())<>. &nbsp;&nbsp;BioWardrobe Experiment Management System, which allows users to store, visualize and analyze epigenomic and transcriptomic next-generation sequencing data using a biologist-friendly, web-based graphical user interface without the need for programming expertize. BioWardrobe is open source and released under the terms of the "GNU General Public License v2":http://www.gnu.org/licenses/old-licenses/gpl-2.0.html (GPL).
+
+
+p. &nbsp;
+
+p. &nbsp;
+
+p. &nbsp;
+
+p. &nbsp;
+
+p. &nbsp;
+
+h2. Documentation
+
+* [[Installation_Guide|Installing BioWardrobe]]
+* [[Administration_Guide|Administration Guide]]
+* [[User_Guide|User Guide]]
+* [[Developer_Guide|Developer Guide]]
+
+h2. Publications
+
+* Kartashov, Andrey V., and Artem Barski. "BioWardrobe: an integrated platform for analysis of epigenomics and transcriptomics data." _Genome Biology_ 16.1 (2015): 158.
+http://www.genomebiology.com/2015/16/1/158
+
+* Papers using BioWardrobe in PubMed: http://www.ncbi.nlm.nih.gov/sites/myncbi/artem.barski.1/collections/48977351/public/
+
+h2. Features 
+
+* [[Basic_Analysis#Adding-Experiment-Record|Universal experiment entry form]]
+* Fully automated [[Basic_Analysis|Basic analysis]]
+** Mapping NGS data by "Bowtie":http://bowtie-bio.sourceforge.net/index.shtml / "STAR":https://github.com/alexdobin/STAR/releases
+** [[Basic_Analysis#Quality-Control-Tab|Quality Control]]
+*** "FASTX-Toolkit":http://hannonlab.cshl.edu/fastx_toolkit/
+*** [[Basic_Analysis#Base-frequency-plot|Base Frequency]]/[[Preliminary_Analysis#QC-plot|QC plot]]
+*** [[Basic_Analysis#Alignment-Statistics|Alignment Statistics]]
+** [[Basic_Analysis#RPKM-list-Tab|Calculating RPKMs]] for RNAs (source:src/reads-counting)
+** [[Basic_Analysis#Islands-list-Tab|Finding islands of enrichment]] for ChIPs with "MACS2":https://github.com/taoliu/MACS/tree/master/MACS2 each island assigned to a gene and region upstream/promoter/exon/intron/intergenic
+*** [[Basic_Analysis#Islands-Distribution-Tab|Islands distribution plot by regions]]
+*** [[Basic_Analysis#Islands-list-Tab|Dynamic data filtering]]
+*** Nucleotide sequence of islands can be saved in [[Basic_Analysis#Islands-list-Tab|fasta format]]
+** Upload to the local copy of "UCSC genome browser":http://genome.ucsc.edu/admin/mirror.html
+** Customizable analysis with R: [[Basic_Analysis_R_Tab|default and custom/editable]] "R":http://www.r-project.org 
+* User-directed [[Advanced analysis]]
+** Differential gene expression analysis with "DESeq":http://bioconductor.org/packages/release/bioc/html/DESeq.html / "DESeq2":http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html
+** Differential binding analysis "MANorm":http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm
+** Average Tag Density Profile plots (source:src/atdp) are available
+*** Around TSS
+*** Gene body coverage
+** Heatmaps 
+** R data processing
+*** "PCA":http://en.wikipedia.org/wiki/Principal_component_analysis
+*** "IDR":https://github.com/nboley/idr
+
+h2. Online demo
+
+p(<>. &nbsp;&nbsp;In this demo https://demo.biowardrobe.com/ BioWardrobe functionality has been limited due to space and computational power constraints. Unlike the full version, users can not create new accounts or folders, cannot download new datasets and cannot run new analysis. However, users can view the datasets already there and view the results of analysis described in our paper. There are 3 accounts/passwords admin/admin, user/user, guest/guest with admin/local admin/worker privileges.
+
+h2. Virtual Machine             
+
+p(. VirtualBox image is provided for those who would like to try BioWardrobe without a hassle of actually installing it.
+
+p(<>. &nbsp;&nbsp;[[Install_VirtualBox_image|VirtualBox Instructions]]
+
+h2. Support & getting help
+
+For getting help or discussing about BioWardrobe, you can browse the "BioWardrobe forums":/projects/wardrobe/boards.
