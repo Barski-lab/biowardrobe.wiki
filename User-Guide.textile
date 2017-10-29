@@ -38,9 +38,9 @@ h2{color:#196797}. Abbreviations
 * VPN: virtual private network
 
 
-h2. [[Basic_Analysis|Basic Analysis]]
+h2. [[Basic Analysis]]
 
-* [[Basic_Analysis#Adding Records|Adding Records]]
+* [[Basic Analysis|https://github.com/Barski-lab/biowardrobe/wiki/Basic-Analysis#adding-experiment-record]]
 ** [[How to find a link to .sra file in GEO]]
 * [[Basic_Analysis#Quality Control Tab|Quality Control Tab]]
 ** [[Basic_Analysis#RNA-Seq|RNA-Seq]]
