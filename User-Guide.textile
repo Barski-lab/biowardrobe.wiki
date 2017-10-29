@@ -14,7 +14,7 @@ p(. At CCHMC Wardrobe experiment management system can only be accessed from wit
 
 h2{color:#196797}. Contributions and Acknowledgements
 
-p(. The Wardrobe software package and users’ guide were generated collaboratively by Artem Barski, PhD and "Andrey V. Kartashov":mailto:porter@porter.st, MS. Editorial assistance was provided by Shawna Hottinger, MS. 
+p(. The Wardrobe software package and users’ guide were generated collaboratively by Artem Barski, PhD and Andrey V. Kartashov, MS. Editorial assistance was provided by Shawna Hottinger, MS. 
 
 h2{color:#196797}. Abbreviations
 
