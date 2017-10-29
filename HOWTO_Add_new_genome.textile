@@ -35,7 +35,7 @@ cp dm3* ../
 h3. STAR index
 
 p(. To make STAR to pay attention to annotation it has to be provided in gtf format. One way to get right annotation is from UCSC genome browser Table Browser function. Save file into @/wardrobe/indices/gtf/dm3_refseq.gtf@
-!{width:50%; height: 50%;}.TableBrowser.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/GenomeTableBrowser.png" height="80%" width="80%">
 
 <pre>
 mkdir -p /wardrobe/indices/STAR/dm3
