@@ -19,7 +19,7 @@ h3. Supported database back-ends
 
 h3. Libraries/tools requirements
 
-p(. List of required libraries and packages that need to be installed before installing BioWardrobe: [[Requirements|Installation_Requirements]]. 
+p(. List of required libraries and packages that need to be installed before installing BioWardrobe: [[Installation Requirements]]. 
 
 h2. Installation steps
 
