@@ -72,7 +72,7 @@ p(. Install script makes all necessary changes to apache. To tune them or troubl
 
 h2. Configuration
 
-* [[Wardrobe Settings|Wardrobe_Preferences]]
+* [[Wardrobe Settings|Wardrobe-Preferences]]
 * [[Apache Settings|Apache-settings]]
 * [[PHP Settings|PHP_Settings]]
 * [[How to add new genome|HOWTO_Add_new_genome]]
