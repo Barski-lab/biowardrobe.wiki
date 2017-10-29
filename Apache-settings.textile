@@ -1,0 +1,169 @@
+h1. Apache Settings
+
+h2. Post install 
+
+p(. By default @install.sh@ script does all the job. It copies BioWardrobe web files into @/wardrobe/ems@ directory and configures apache2. If additional tuning is needed the default settings are provided below for your convenience.
+
+h2. Required Apache2 Modules
+
+p(. The following apache2 modules have to be enabled in apache config file, instructions are provided below.
+
+h3. BioWardrobe
+
+# mod_php5
+# mod_ssl
+# mod_alias
+# mod_autoindex
+
+h3. UCSC GenomeBrowser
+
+# mod_include
+# mod_rewrite
+
+h2. OpenSUSE 13.xx
+
+h3. Enable Modules
+
+p(. To enable modules, edit file @/etc/sysconfig/apache2@, find variable @APACHE_MODULES@ and add required modules to the list.
+
+<pre><code class="bash">
+# EXAMPLES:
+#
+# fairly minimal
+# APACHE_MODULES="authz_host alias auth dir log_config mime setenvif"
+#
+# apache's default installation
+# APACHE_MODULES="authz_host actions alias asis auth autoindex cgi dir imap include log_config mime negotiation setenvif status userdir"
+# your settings
+
+APACHE_MODULES="actions auth_basic authn_file authz_host authz_groupfile authz_user authn_core authz_core 
+dir env expires include log_config mime negotiation setenvif
+socache_shmcb reqtimeout deflate filter remoteip
+php5 autoindex ssl alias"
+
+</code></pre>
+
+h3.  Apache Systemd Configuration
+
+p. To allow pictures to be uploaded from web interface the directory @$wardrobe/$preliminary/$record_uid@ has to be created by php with wwwrun user privileges. Cron scripts also need write permissions to that directory that is why apache's umask has to be changed. To do that edit startup config @/etc/systemd/system/apache2.service@ and add parameter @UMask=0002@ somewhere within  @[Service]@ group. Additional info can be found here https://wiki.archlinux.org/index.php/Systemd#Writing_unit_files.
+
+<pre>
+[Unit]
+Description=The Apache Webserver
+Wants=network.target nss-lookup.target
+After=network.target nss-lookup.target
+Before=getty@tty1.service
+
+[Service]
+Type=notify
+PrivateTmp=true
+EnvironmentFile=/etc/sysconfig/apache2
+ExecStart=/usr/sbin/start_apache2 -D SYSTEMD -DFOREGROUND -k start
+ExecReload=/usr/sbin/start_apache2 -D SYSTEMD -DFOREGROUND -k graceful
+ExecStop=/usr/sbin/start_apache2 -D SYSTEMD -DFOREGROUND -k graceful-stop
+UMask=0002
+
+[Install]
+WantedBy=multi-user.target
+
+</pre>
+
+h3. Apache2 VirtualHost Settings
+
+p(. Default directory where VirtualHost config files are located is @/etc/apache2/vhosts.d/@ the install script copies wardrobe.conf into it. You have to change the server name parameter in config file @ServerName wardrobe@ instructions: http://httpd.apache.org/docs/2.2/mod/core.html#servername. You can access BioWardrobe web site by this name.
+
+<pre>
+<VirtualHost *:80>
+    ServerName wardrobe    
+    ServerAdmin wardrobe@wardrobe
+
+    HostnameLookups Off
+    UseCanonicalName Off
+    ServerSignature Off
+
+    DocumentRoot "/wardrobe/ems/"
+    <Directory "/wardrobe/ems/">
+        AllowOverride All
+        XBitHack on
+        Options -Indexes +MultiViews +FollowSymLinks +Includes
+        Order Allow,Deny
+        Allow from all
+    </Directory>
+
+    Alias /RAW-DATA/ "/wardrobe/RAW-DATA/"
+
+    <Directory "/wardrobe/RAW-DATA/">
+     AllowOverride All
+     SSLOptions +StdEnvVars
+     Options +Indexes +FollowSymLinks
+        Order Allow,Deny
+        Allow from all
+    </Directory>
+
+    Alias /ANL-DATA/ "/wardrobe/ANL-DATA/"
+
+    <Directory "/wardrobe/ANL-DATA/">
+     AllowOverride All
+     SSLOptions +StdEnvVars
+     Options +Indexes +FollowSymLinks
+        Order Allow,Deny
+        Allow from all
+    </Directory>
+
+</VirtualHost>              
+</pre>
+
+h2. MacOS X
+
+p(. Install script makes symbolic link into @/Library/WebServer/Documents/@ directory with the command:
+
+<pre><code class="bash">
+ln -s /wardrobe/ems /Library/WebServer/Documents/ems
+</code></pre>
+
+h3. Enable Modules
+
+p(. To enable modules, edit file @/etc/apache2/httpd.conf@, find next block and uncomment necessary modules.
+
+<pre><code class="bash">
+#
+# Dynamic Shared Object (DSO) Support
+#
+# To be able to use the functionality of a module which was built as a DSO you
+# have to place corresponding `LoadModule' lines at this location so the
+# directives contained in it are actually available _before_ they are used.
+# Statically compiled modules (those listed by `httpd -l') do not need
+# to be loaded here.
+# 
+# Example:
+# LoadModule foo_module modules/mod_foo.so
+#
+LoadModule authn_file_module libexec/apache2/mod_authn_file.so
+...
+LoadModule rewrite_module libexec/apache2/mod_rewrite.so
+LoadModule php5_module libexec/apache2/libphp5.so
+</code>
+</pre>
+
+h2. Install SSL Certificate
+
+p(. SSL Certificate is not required for correct BioWardrobe work. It is recommended to all of you who are interested in encrypted connection between server and end user's browser to take a look into this *free* book: 
+
+!https://www.feistyduck.com/library/openssl%2dcookbook/online/book-cover.png!:https://www.feistyduck.com/library/openssl%2dcookbook/online/
+
+> This book is intended primarily for OpenSSL users who need to perform routine tasks of key and certificate generation and configure programs that rely on OpenSSL for SSL/TLS functionality. The majority of the Internet is powered by open source products, and virtually all of those projects rely on OpenSSL. Apache httpd has long been a favorite, but it’s now being pursued by nginx, which is increasingly gaining in popularity. And, even in the Java camp, Apache Tomcat performs better when coupled with OpenSSL, replacing the native Java implementation of SSL/TLS.
+
+* To make a trustable signed certificate use https://www.startssl.com
+* Self Signed SSL Certificate
+** http://www.freebsdmadeeasy.com/tutorials/web-server/apache-ssl-certs.php 
+** Intermediate certificate https://jamielinux.com/articles/2013/08/create-an-intermediate-certificate-authority/
+
+p. Self signed useful script, make a folder, copy/edit file @/etc/ssl/openssl.cnf@ into the folder. Use next commands to create a certificate:
+
+<pre>
+ echo 1000 > serial
+ touch index.txt
+ openssl req -new -x509 -days 3650 -extensions v3_ca -keyout cakey.private.pem -out cacert.pem -config ./openssl.cnf
+ openssl req -nodes -newkey rsa:2048 -new -keyout wardrobe.key -out wardrobe.csr -config ./openssl.cnf
+ openssl ca -config ./openssl.cnf -out wardrobe.pem  -infiles wardrobe.csr
+</pre>
