@@ -75,4 +75,4 @@ h2. Configuration
 * [[Wardrobe Settings|Wardrobe-Preferences]]
 * [[Apache Settings|Apache-settings]]
 * [[PHP Settings|PHP_Settings]]
-* [[How to add new genome|HOWTO_Add_new_genome]]
+* [[How to add new genome]]
