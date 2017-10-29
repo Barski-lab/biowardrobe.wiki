@@ -1,0 +1,104 @@
+{{>toc}}
+
+h1. Installation Requirements
+
+p(. You have to install this packages either on Linux (OpenSUSE 13.xx) or MacOS X (10.10 with "homebrew":http://brew.sh). All the executables have to be in the system @$PATH@ (/usr/local/bin is ok).
+
+* apache 2.2.xx/PHP 5
+* Local "mirror":http://genome.ucsc.edu/admin/mirror.html of UCSC genome browser
+* "SRA NCBI tools":http://www.ncbi.nlm.nih.gov/Traces/sra/?view=software
+* R package with libraries
+** "DESeq":http://bioconductor.org/packages/release/bioc/html/DESeq.html
+** "DESeq2":http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html
+** "RMySQL":http://cran.r-project.org/package=RMySQL
+** "Rsamtools":http://www.bioconductor.org/packages/release/bioc/html/Rsamtools.html
+** "BiocParallel":http://bioconductor.org/packages/release/bioc/html/BiocParallel.html
+** "GenomicAlignments":http://www.bioconductor.org/packages/release/bioc/html/GenomicAlignments.html
+** [[Install_Wardrobe_R_Library|Wardrobe]]
+* "FASTX-Toolkit":http://hannonlab.cshl.edu/fastx_toolkit/
+* "MANorm":http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm
+* "samtools":http://www.htslib.org/download/
+* "STAR":https://github.com/alexdobin/STAR/releases
+* "bowtie 1.0.1":http://bowtie-bio.sourceforge.net/index.shtml
+* "MACS2":https://github.com/taoliu/MACS/tree/master/MACS2
+* "IDR":https://github.com/nboley/idr
+* Qt 5.3.0 and above
+* Python 2.7
+* boost C++ libraries 1.55 and above
+* "MariaDB 10.0.xx":https://downloads.mariadb.org or "MySQL 5.6.xx":http://dev.mysql.com/downloads/
+* Xcode (for MacOS X only)
+
+Below are tips for installing some of these packages:
+
+h3.          OpenSUSE 13.xx
+
+p(. Some of the requirements are included in OpenSUSE distribution. To install them run this command in the shell
+
+<pre>
+sudo zypper in apache2 apache2-mod_php5 php5 php5_mysql mariadb mariadb-errormessages libqt5* boost-devel libboost*
+</pre>
+
+p(. To install R package you can use these commands in the shell:
+
+<pre>
+sudo zypper ar http://download.opensuse.org/repositories/devel:/languages:/R:/patched/openSUSE_13.2/devel:languages:R:patched.repo
+sudo zypper ref
+sudo zypper in R-patched R-patched-devel
+</pre>
+
+p(. To install other packages follow instructions on their pages.
+
+h2. MacOS X
+
+* Enabling Apache2 server and PHP5, here is a good manual https://discussions.apple.com/docs/DOC-3083.
+* Install "homebrew":http://brew.sh usually by this command @ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"@ but check the site
+* Run:
+** <pre>brew update 
+brew doctor
+brew install mariadb
+brew install --with-mysql Qt5
+brew link --force Qt5
+brew install boost
+brew tap homebrew/science
+brew install samtools
+brew install bowtie
+brew install r
+brew install sratoolkit
+brew install fastx_toolkit
+</pre>
+
+p(. I prefer to use brewed version of R: it is much easier to upgrade.
+
+h3. Useful links
+
+* https://github.com/Homebrew/homebrew-science
+
+h2. Installation of R packages:
+
+<pre>
+source("http://bioconductor.org/biocLite.R")
+biocLite()
+install.packages("RMySQL")
+biocLite("Rsamtools")
+biocLite("BiocParallel")
+biocLite("GenomicAlignments")
+biocLite("DESeq")
+biocLite("DESeq2")
+biocLite("affy")
+install.packages("R.oo")
+install.packages("R.utils")
+install.packages(c("R.basic"), contriburl="http://www.braju.com/R/repos/")
+install.packages("scatterplot3d")
+</pre>
+In the wardrobe source dir (/wardrobe/src by default) run:
+<pre>
+cd ./scripts/R
+R CMD INSTALL wardrobe 
+</pre>
+
+h2. Python
+
+<pre>
+sudo easy_install pip
+sudo pip install MACS2
+</pre>
