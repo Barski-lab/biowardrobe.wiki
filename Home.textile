@@ -55,8 +55,8 @@ h2. Virtual Machine
 
 p(. VirtualBox image is provided for those who would like to try BioWardrobe without a hassle of actually installing it.
 
-p(<>. &nbsp;&nbsp;[[Install_VirtualBox_image|VirtualBox Instructions]]
+p(<>. &nbsp;&nbsp;[[VirtualBox Instructions|Install_VirtualBox_image]]
 
 h2. Support & getting help
 
-For getting help or discussing about BioWardrobe, you can browse the "BioWardrobe forums":https://github.com/Barski-lab/biowardrobe/issues.
+For getting help or discussing about BioWardrobe, you can browse the "BioWardrobe Issues":https://github.com/Barski-lab/biowardrobe/issues.
