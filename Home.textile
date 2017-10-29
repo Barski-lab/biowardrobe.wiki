@@ -1,17 +1,9 @@
-!<{width:200px;height:200px}.Logo2.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/Logo2.png" align="left" height="200" width="200">
 
 p. &nbsp;
 
 p(())<>. &nbsp;&nbsp;BioWardrobe Experiment Management System, which allows users to store, visualize and analyze epigenomic and transcriptomic next-generation sequencing data using a biologist-friendly, web-based graphical user interface without the need for programming expertize. BioWardrobe is open source and released under the terms of the "GNU General Public License v2":http://www.gnu.org/licenses/old-licenses/gpl-2.0.html (GPL).
 
-
-p. &nbsp;
-
-p. &nbsp;
-
-p. &nbsp;
-
-p. &nbsp;
 
 p. &nbsp;
 
