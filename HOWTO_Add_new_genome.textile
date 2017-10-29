@@ -1,0 +1,60 @@
+h1. How to add a new genome
+
+h2. UCSC Genome Browser
+
+h3. Downloading genome browser MySQL/MariaDB database
+
+p(. Download genome of interest into MySQL data directory (/var/lib/mysql for OpenSUSE).
+
+<pre><code class="bash">
+ rsync -avzP rsync://hgdownload.cse.ucsc.edu/mysql/dm3/ ./dm3/
+ chown -R mysql.mysql ./dm3
+</code></pre>
+
+h2. Add indices
+
+p(. Download a corresponding fasta files into @/wardrobe/indices/dm3@, unzip and make one file, for example
+
+<pre>
+mkdir -p /wardrobe/indices/dm3
+cd /wardrobe/indices/dm3
+ncftpget ftp://hgdownload.cse.ucsc.edu/goldenPath/dm3/chromosomes/*
+
+zcat *.gz >>dm3.fa
+</pre>
+
+h3. Bowtie index
+
+p(. Make a bowtie index than copy it into /wardrobe/indices
+
+<pre>
+bowtie-build dm3.fa dm3
+cp dm3* ../
+</pre>
+
+h3. STAR index
+
+p(. To make STAR to pay attention to annotation it has to be provided in gtf format. One way to get right annotation is from UCSC genome browser Table Browser function. Save file into @/wardrobe/indices/gtf/dm3_refseq.gtf@
+!{width:50%; height: 50%;}.TableBrowser.png!
+
+<pre>
+mkdir -p /wardrobe/indices/STAR/dm3
+cd /wardrobe/indices/STAR/dm3
+STAR --runMode genomeGenerate --genomeDir ./ --genomeFastaFiles ../../dm3/dm3.fa --runThreadN 48 --sjdbGTFfile ../../gtf/dm3_refseq.gtf --sjdbOverhang 100 
+</pre>
+
+h3. Ribosomal index
+
+p(. Download a ribosomal sequence in fasta format then make a bowtie index with the prefix ribo and organism @bowtie-build ribo.fasta ribo_dm3@ and put index files into @/wardrobe/indices/@
+
+
+h2. Wardrobe update
+
+p(. Run next SQL command in command line mysql tool or in MySQL Workbench. 
+
+<pre><code class="SQL">
+INSERT INTO ems.`genome` VALUES(genome,db,findex,annotation,annottable,gsize)
+('D. melanogaster v3','dm3','dm3','dm3_refseq_genes','refGene','1.2e8');
+</code></pre>
+
+p(. Where @db@ is UCSC genome browser database name dm3 in my case and @findex@ is the base name used in bowtie-build and directory name after STAR/. 
