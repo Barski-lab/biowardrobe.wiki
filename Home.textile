@@ -22,20 +22,20 @@ http://www.genomebiology.com/2015/16/1/158
 
 h2. Features 
 
-* [[Basic_Analysis#Adding-Experiment-Record|Universal experiment entry form]]
-* Fully automated [[Basic_Analysis|Basic analysis]]
+* [[Universal experiment entry form|Basic_Analysis#Adding-Experiment-Record]]
+* Fully automated [[Basic analysis|Basic_Analysis]]
 ** Mapping NGS data by "Bowtie":http://bowtie-bio.sourceforge.net/index.shtml / "STAR":https://github.com/alexdobin/STAR/releases
-** [[Basic_Analysis#Quality-Control-Tab|Quality Control]]
+** [[Quality Control|Basic_Analysis#Quality-Control-Tab]]
 *** "FASTX-Toolkit":http://hannonlab.cshl.edu/fastx_toolkit/
-*** [[Basic_Analysis#Base-frequency-plot|Base Frequency]]/[[Preliminary_Analysis#QC-plot|QC plot]]
-*** [[Basic_Analysis#Alignment-Statistics|Alignment Statistics]]
-** [[Basic_Analysis#RPKM-list-Tab|Calculating RPKMs]] for RNAs (source:src/reads-counting)
-** [[Basic_Analysis#Islands-list-Tab|Finding islands of enrichment]] for ChIPs with "MACS2":https://github.com/taoliu/MACS/tree/master/MACS2 each island assigned to a gene and region upstream/promoter/exon/intron/intergenic
-*** [[Basic_Analysis#Islands-Distribution-Tab|Islands distribution plot by regions]]
-*** [[Basic_Analysis#Islands-list-Tab|Dynamic data filtering]]
-*** Nucleotide sequence of islands can be saved in [[Basic_Analysis#Islands-list-Tab|fasta format]]
+*** [[Base Frequency|Basic_Analysis#Base-frequency-plot]]/[[QC plot|Preliminary_Analysis#QC-plot]]
+*** [[Alignment Statistics|Basic_Analysis#Alignment-Statistics]]
+** [[Calculating RPKMs|Basic_Analysis#RPKM-list-Tab]] for RNAs (source:src/reads-counting)
+** [[Finding islands of enrichment|Basic_Analysis#Islands-list-Tab]] for ChIPs with "MACS2":https://github.com/taoliu/MACS/tree/master/MACS2 each island assigned to a gene and region upstream/promoter/exon/intron/intergenic
+*** [[Islands distribution plot by regions|Basic_Analysis#Islands-Distribution-Tab]]
+*** [[Dynamic data filtering|Basic_Analysis#Islands-list-Tab]]
+*** Nucleotide sequence of islands can be saved in [[fasta format|Basic_Analysis#Islands-list-Tab]]
 ** Upload to the local copy of "UCSC genome browser":http://genome.ucsc.edu/admin/mirror.html
-** Customizable analysis with R: [[Basic_Analysis_R_Tab|default and custom/editable]] "R":http://www.r-project.org 
+** Customizable analysis with R: [[default and custom/editable|Basic_Analysis_R_Tab]] "R":http://www.r-project.org 
 * User-directed [[Advanced analysis]]
 ** Differential gene expression analysis with "DESeq":http://bioconductor.org/packages/release/bioc/html/DESeq.html / "DESeq2":http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html
 ** Differential binding analysis "MANorm":http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm
