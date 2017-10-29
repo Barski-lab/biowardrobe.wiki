@@ -1,0 +1,66 @@
+h1{color:#196797}. BioWardrobe 
+
+Experiment Management System
+
+h2{color:#196797}. Introduction
+
+p(. BioWardrobe is a software package for storing and analyzing ChIP-Seq, RNA-Seq and similar datasets. The Wardrobe workflow is separated into two parts, preliminary analysis and advanced analysis. During preliminary analysis, sequence data are downloaded, processed, evaluated for quality and mapped onto a local mirror of the genome browser. Advanced analysis involves comparing and integrating different datasets. 
+
+h2{color:#196797}. Access
+
+p(. Wardrobe source code and installation guide can be downloaded from https://biowardrobe.com/
+
+p(. At CCHMC Wardrobe experiment management system can only be accessed from within Cincinnati Children’s secure network (i.e. on site or via VPN) by authorized users. A laboratory group and laboratory administrator account can be set up with "Artem Barski, PhD":mailto:artem.barski@cchmc.org. Laboratory administrator account is allowed to add or remove users from the laboratory group and manage experiments records. To encourage collaboration, analyzed data track can be viewed on the UCSC genome browser, but not analyzed, by all accounts irrespective of whether that information has been placed in a shared folder (there is no anonymous access to Wardrobe).
+
+h2{color:#196797}. Contributions and Acknowledgements
+
+p(. The Wardrobe software package and users’ guide were generated collaboratively by Artem Barski, PhD and "Andrey V. Kartashov":mailto:porter@porter.st, MS. Editorial assistance was provided by Shawna Hottinger, MS. 
+
+h2{color:#196797}. Abbreviations
+
+* ATDP: average tag density profile
+* CCHMC: Cincinnati Children’s Hospital Medical Center
+* ChIP: chromatin immunoprecipitation
+* ChIP-Seq: chromatin immunoprecipitation sequencing
+* DESeq: differential gene expression analysis 
+* DNA-Seq: deoxyribonucleic acid sequencing 
+* ERCC: External RNA Control Consortium (ERCC), used in the context of an established set of RNA standards
+* FASTQ: a next-generation sequencing data format
+* MACS: model-based analysis of ChIP-Seq
+* MAnorm: a model for quantitative comparison of ChIP-Seq datasets
+* MWW: Mann-Whitney-Wilcoxon test
+* QC: quality control
+* RNA-Seq: ribonucleic acid sequencing
+* RPKM: reads per kilobase per million
+* Seq: sequencing
+* SRA: sequence read archive (previously known as short read archive), a type of data format
+* TSS: transcription start site(s)
+* VPN: virtual private network
+
+
+h2. [[Basic_Analysis|Basic Analysis]]
+
+* [[Basic_Analysis#Adding Records|Adding Records]]
+** [[How to find a link to .sra file in GEO]]
+* [[Basic_Analysis#Quality Control Tab|Quality Control Tab]]
+** [[Basic_Analysis#RNA-Seq|RNA-Seq]]
+** [[Basic_Analysis#DNA-Seq|DNA-Seq]]
+* [[Basic_Analysis#Genome browser Tab|Genome browser Tab]]
+* [[Basic_Analysis#RPKM list Tab|RPKM list Tab]]
+* [[Basic_Analysis#Islands list Tab|Islands list Tab]]
+* [[Basic_Analysis#R-Tab|R Tab]]
+* [[Basic_Analysis#Average Tag Density Tab|Average Tag Density Tab]]
+* [[Basic_Analysis#Islands Distribution Tab|Islands Distribution Tab]]
+
+h2. [[Advanced_Analysis|Advanced Analysis]]
+
+* [[Advanced_Analysis#Differential Gene Expression and Gene Sets|Differential Gene Expression and Gene Sets]]
+* [[Advanced_Analysis#Average Tag Density Profiles and Heatmaps|Average Tag Density Profiles and Heatmaps]]
+* [[Advanced_Analysis#Differential ChIP-Seq Enrichment - MANorm|Differential ChIP-Seq Enrichment - MANorm]]
+
+h2. [[Wardrobe_Settings|Wardrobe Settings]]
+
+* [[Wardrobe_Settings#Personal Settings|Personal Settings]]
+* [[Wardrobe_Settings#Folders|Folders]]
+* [[Wardrobe_Settings#Catalogs|Catalogs]]
+* [[Wardrobe_Settings#User Management|User Management]]
