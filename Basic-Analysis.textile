@@ -1,5 +1,3 @@
-h1. Basic Analysis
-
 p(. Use the Experiments window to perform basic data analysis and view the results (Data & Analysis>Experiments).
 
 <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig1.png" height="30%" width="30%">
@@ -21,12 +19,12 @@ h3. Step 2 - Open Experiment Window
 
 Press the “New” button in the toolbar of "Laboratory data" window. 
 <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig3.png" height="50%" width="50%">
-_Tip_: If the record to be entered is similar to one that already exists, it can be created by clicking the “Duplicate record” icon !tables.png! located in the last column of the table. 
+_Tip_: If the record to be entered is similar to one that already exists, it can be created by clicking the “Duplicate record” icon <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/tables.png"> located in the last column of the table. 
 
 h3. Step 3 - Fill in the Experiment form 
 
 Experiment form has four tabs: “General info”, “Protocol”, “Notes” and “Advanced”.
-!{width:60%;height:60%;padding: 10px;}.Fig4.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig4.png" height="80%" width="80%">
 
 h4. *General info tab*
 
@@ -34,10 +32,10 @@ h4. *General info tab*
 The following parameters in "General info" tab are needed to describe your sample: Cells, Conditions, Genome Type, Experiment Type, Fragmentation and Experiment Date. Donor field is not in use currently, but will be used for paired statistical analysis in the future.
 **** Parameters for RNA-Seq or ChIP-Seq
 ****# Genome Type
-!{width:30%;height:30%;padding: 10px;}.Fig5.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig5.png" height="80%" width="80%">
 Select the genome to which the data will be mapped: Use the “+ spike” option only if you are using ERCC controls for RNA-Seq.
 ****# Experiment Type 
-!{width:30%;height:30%;padding: 10px;}.Fig6.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig6.png" height="80%" width="80%">
 ****** Select DNA-Seq for ChIP-Seq, DNase-Seq, MNase-Seq and all other experiments in which the data need to be mapped to the genome; select RNA-Seq for experiments in which mapping to a transcriptome is preferred. 
 ****** Select paired-end (“pair”) or single read. If paired-end read is selected, BioWardrobe will expect to match two FASTQ files from core or one SRA from external source. If the stranded RNA-Seq protocol was used, please select “dUTP”, as this will affect RPKM calculations.
 ****# Fragmentation 
@@ -48,7 +46,7 @@ When you choose "DNA-Seq" or "DNA-Seq pair" as an "Experiment type" additional p
 ***** Antibody
 Select your ChIP antibody or other protocol (e.g. DNaseI). This selection will affect the pipeline parameters and island calling (e.g. narrow peaks vs. broad peaks in MACS). The pipelines and parameters for each antibody can be set up in the antibody catalog by laboratory-level administrators. You can also add antibody catalog # for your records.
 ***** Background/Controls/Input
-!{width:30%;height:30%;padding: 10px;}.Fig4_1.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig4_1.png" height="80%" width="80%">
 If you want MACS2 to use an input library as a control during peak calling, you can specify the control record using the drop down menu. This menu contains all samples that has been designated as controls. You can designate a sample to be used as a control using a checkmark on the right. When adding control to a record that has already been processed, remember to click the “Force to repeat analysis” checkmark on the advanced tab and click Save.
 *** "Experiment Arrangement" fieldset: 
 ***# Experiment’s short name: 
