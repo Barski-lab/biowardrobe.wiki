@@ -22,20 +22,20 @@ http://www.genomebiology.com/2015/16/1/158
 
 h2. Features 
 
-* [[Universal experiment entry form|Basic_Analysis#Adding-Experiment-Record]]
-* Fully automated [[Basic analysis|Basic_Analysis]]
+* [[Universal experiment entry form|Basic-Analysis#adding-experiment-record]]
+* Fully automated [[Basic analysis]]
 ** Mapping NGS data by "Bowtie":http://bowtie-bio.sourceforge.net/index.shtml / "STAR":https://github.com/alexdobin/STAR/releases
-** [[Quality Control|Basic_Analysis#Quality-Control-Tab]]
+** [[Quality Control|Basic-Analysis#quality-control-tab]]
 *** "FASTX-Toolkit":http://hannonlab.cshl.edu/fastx_toolkit/
-*** [[Base Frequency|Basic_Analysis#Base-frequency-plot]]/[[QC plot|Preliminary_Analysis#QC-plot]]
+*** [[Base Frequency|Basic-Analysis#base-frequency-plot]]/[[QC plot|Preliminary-Analysis#QC-plot]]
 *** [[Alignment Statistics|Basic_Analysis#Alignment-Statistics]]
 ** [[Calculating RPKMs|Basic_Analysis#RPKM-list-Tab]] for RNAs (source:src/reads-counting)
 ** [[Finding islands of enrichment|Basic_Analysis#Islands-list-Tab]] for ChIPs with "MACS2":https://github.com/taoliu/MACS/tree/master/MACS2 each island assigned to a gene and region upstream/promoter/exon/intron/intergenic
-*** [[Islands distribution plot by regions|Basic_Analysis#Islands-Distribution-Tab]]
-*** [[Dynamic data filtering|Basic_Analysis#Islands-list-Tab]]
-*** Nucleotide sequence of islands can be saved in [[fasta format|Basic_Analysis#Islands-list-Tab]]
+*** [[Islands distribution plot by regions|Basic-Analysis#islands-distribution-tab]]
+*** [[Dynamic data filtering|Basic-Analysis#islands-list-tab]]
+*** Nucleotide sequence of islands can be saved in [[fasta format|Basic-Analysis#islands-list-tab]]
 ** Upload to the local copy of "UCSC genome browser":http://genome.ucsc.edu/admin/mirror.html
-** Customizable analysis with R: [[https://github.com/Barski-lab/biowardrobe/wiki/Basic-Analysis#r-tab|default and custom/editable]] "R":http://www.r-project.org 
+** Customizable analysis with R: [[default and custom/editable|Basic-Analysis#r-tab]] "R":http://www.r-project.org 
 * User-directed [[Advanced analysis]]
 ** Differential gene expression analysis with "DESeq":http://bioconductor.org/packages/release/bioc/html/DESeq.html / "DESeq2":http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html
 ** Differential binding analysis "MANorm":http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm
