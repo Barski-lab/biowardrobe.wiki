@@ -18,24 +18,24 @@ h2. Differential Gene Expression and Gene Sets
 p(. To perform the differential gene expression analysis, go to DESeq. DESeq or DESeq2 will be automatically choose based on replicates number. DESeq allows the statistical analysis to be performed even if the data include monoplicates. If you have at least duplicates for all of the sample conditions, DESeq2 will be performed because it utilizes more powerful statistical aproaches. As an example, we will perform the analysis described in our paper (Kartashov, Barski, in preparation).
 
 p(. To add raw data to the project, first create a condition by typing the name in the top right box (highlighted in purple below). 
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/de_Fig1.png" width="250px">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/ge_Fig1.png" width="250px">
 
 p(. Next, identify datasets related to this condition. Open the RNA-Seq data tab by clicking the >> button (highlighted in red above).
 
 p(. In the “RNA-Seq data” tab, all of the RNA-seq experiments available to you are listed. These can be filtered by folder or searched by a keyword.
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/de_Fig2.png" width="600px">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/ge_Fig2.png" width="600px">
 
 p(. To add a dataset to the specified condition, drag it with your mouse from the “RNA-Seq data” tab to the appropriate subfolder of the Raw Data folder of the “Genes Lists” tab.
 
-p(. After defining the conditions and adding the desired raw datasets to these conditions, click the <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/de_index_add.png"> icon in the far right column to set up DESeq analysis. In the next window, 
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/de_Fig3.png" width="350">
+p(. After defining the conditions and adding the desired raw datasets to these conditions, click the <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/ge_index_add.png"> icon in the far right column to set up DESeq analysis. In the next window, 
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/ge_Fig3.png" width="350">
 
 list the conditions that you want to compare. To include additional conditions, use the “+”. Provide a unique name for analysis and select whether you want to compare expression by isoform, TSS or gene. Series type is used when more than 2 conditions are compared. Assuming that we have 3 conditions (1, 2 and 3), selecting “Pairwise series” will perform all pairwise comparisons (1-2, 1-3, 2-3), whereas “Time series” will perform 1-2 and 2-3 and “Kinetics series” will perform 1-2 and 1-3. After setting up the conditions, click the run button.
 
 p(. DESeq analysis can take up to 10 minutes. After the analysis is complete, data can be saved in a .csv file by clicking the Save icon.
 
-p(. After the analysis is complete, we can filter genes and create gene sets by clicking the filter <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/de_funnel_add.png"> icon.  
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/de_Fig4.png" width="400px">
+p(. After the analysis is complete, we can filter genes and create gene sets by clicking the filter <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/ge_funnel_add.png"> icon.  
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/ge_Fig4.png" width="400px">
 
 p(. In order to create gene sets, DESeq results can be filtered using parameters such as p-value, p-adjusted, RPKMs, and chromosome, as well as logical operators (e.g. AND/OR).
 
