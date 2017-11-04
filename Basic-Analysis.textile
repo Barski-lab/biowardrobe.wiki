@@ -160,6 +160,21 @@ http://meme.nbcr.net/meme/doc/meme-chip.html
 http://melina2.hgc.jp/public/index.html 
 
 {{include(Basic_Analysis_R_Tab)}}
+h2. R Tab
+
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/R_Fig1.png" height="100%" width="100%">
+
+p(. &nbsp;&nbsp;R tab was included to allow for easy integration of specialized tools into Wardrobe. It can be used to run R code within Wardrobe. Currently default code creates pileup vs. peak rank graphs and peak length histogram for ChIP-Seq. Additionally, this window is used to output plots produced by MACS. 
+
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/R_Fig2.png" height="100%" width="100%">
+
+
+p(. &nbsp;&nbsp;For RNA-Seq, the default R code creates gene body coverage and RPKM histogram. 
+
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/R_Fig3.png" height="100%" width="100%">
+
+
+p(. &nbsp;&nbsp;Custom R code can be edited by administrators in the Source tab. Please see help file for the Wardrobe R library for reference.   
 
 h2. Average Tag Density Tab
 
