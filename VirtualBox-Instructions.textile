@@ -16,11 +16,11 @@ h3. Step 3
 
 p(. Add existing image into VirtualBox. Choose "Machine->Add" in the menu.
 
-!{width:50%;height:50%}.Fig1.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/vm/Fig1.png" height="70%" width="70%">
 
 h2. Run BioWardrobe
 
-!{width:50%;height:50%}.Fig2.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/vm/Fig2.png" height="70%" width="70%">
 
 h2. Accessing Biowardrobe 
  
@@ -33,13 +33,13 @@ h2. Changing Port
 
 p(. You can change default 8080 port if it is used by other programs.
 
-!{width:30%;height:30%}.Fig3.png!
-!{width:30%;height:30%}.Fig4.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/vm/Fig3.png" height="50%" width="50%">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/vm/Fig4.png" height="50%" width="50%">
 
 h2. Virtual Machine does not start
 
 p(. If Virtual Box produces an error saying that VT-x (virtualization) is disabled in BIOS, you need to enable it. 
 
-!{width:40%;height:40%}.Fig5.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/vm/Fig5.png" height="50%" width="50%">
 
 p(. To enable VTX, restart the computer and hold the Del or F10 key to enter BIOS. Virtualization can be found under Security or Advanced headings in BIOS parameters.
