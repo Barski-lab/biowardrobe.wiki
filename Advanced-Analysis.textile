@@ -1,14 +1,15 @@
 p(. To open the Project designer window go to Data & Analysis>Analyze. 
 
-!{width:300px}.Fig1.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/m_Fig1.png" width="300px">
+
 
 p(. In the project designer, a new project can be created by typing its name in the top left field and then pressing enter on your keyboard.
 
-!{width:300px}.Fig2.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/m_Fig2.png" width="300px">
 
 p(. Select created project and panels with available analysis will appear. 
 
-!{width:600px}.Fig3.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/m_Fig3.png" width="600px">
 
 The project designer window shows several available types of analysis:
 
