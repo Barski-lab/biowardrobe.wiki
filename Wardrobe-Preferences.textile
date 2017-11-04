@@ -1,3 +1,21 @@
-h2. Wardrobe Preferences
+h1. Wardrobe Settings
 
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/WardrobeSettings.png" align="left" height="80%" width="80%">
+h2. Personal Settings
+
+p(. Go to Wardrobe>Personal Settings to add/change your personal information, including e-mail and password. Please make sure to enter your login name and password for the CCHMC sequencing core facility correctly. 
+
+h2. Folders
+
+p(. Folders can be added, shared and removed by laboratory-level administrators. To enter the folder management window, go to Data & Analysis>Folders.
+
+p(. Folders can be added by typing the new folder’s name in field on the top right of the window. Folders can be shared by selecting the folder and adding a checkmark next to the laboratory name. When folders are deleted, the contents have to be copied into another folder (The copy dialog will appear after clicking the delete button).
+
+h2. Catalogs
+
+p(. Wardrobe uses catalogs to define several terms, such as conditions for fragmentation, crosslinking and antibodies. Only laboratory-level administrators can edit the catalogs. Currently, only the antibody catalog is used to define pipelines that will be utilized with a given antibody. The only selection is whether to use the narrow peaks or broad peaks method in MACS for a given antibody.
+
+h2. User Management
+
+p(. To add a user, go to Wardrobe>Users and groups. There will be the list of users from your laboratory. Here laboratory administrators can add users and reset their Wardrobe and CCHMC core facility passwords.
+
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/WardrobeSettings.png" align="left" height="100%" width="100%">
