@@ -65,9 +65,8 @@ h2. Differential ChIP-Seq Enrichment - MANorm
 
 p(. Areas of the genome that are differentially modified can be identified using MANorm. The set-up window can be opened by clicking the MANorm icon in the Project designer window. Adding raw data, and identifying conditions are done similarly to the DESeq analysis (see Differential Gene Expression and Gene Sets section of this guide).
 
-!{width:600px;}.Fig1.png!
-
-!{width:300px;}.Fig2.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/ma_Fig1.png" width="600px">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/ma_Fig2.png" width="300px">
 
 p(. MANorm analysis can take up to an hour. The results can be viewed or saved using the icons next to the analysis result. In addition to displaying the islands, the table shows the neighboring genes and where the island is located relative to these genes. We recommend filtering the list on the basis of both the p-value and rescaled M (log2 fold change).
 
