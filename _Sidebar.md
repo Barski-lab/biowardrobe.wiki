@@ -1,3 +1,5 @@
 * [Home](https://github.com/Barski-lab/biowardrobe/wiki)
   * [Installation](https://github.com/Barski-lab/biowardrobe/wiki/Installing-BioWardrobe)
   * [User Guide](https://github.com/Barski-lab/biowardrobe/wiki/User-Guide)
+    * [Basic Analysis](https://github.com/Barski-lab/biowardrobe/wiki/Basic-Analysis)
+    * [Advanced Analysis](https://github.com/Barski-lab/biowardrobe/wiki/Advanced-Analysis)
