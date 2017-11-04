@@ -1,0 +1,45 @@
+h1. Run Virtual Machine With BioWardrobe
+
+p(. VirtualBox image is provided for those who would like to try BioWardrobe without a hassle of actually installing it. We do NOT recommend to use BioWardrobe virtual machine in production. The  image includes drosophila genome (dm3) and other genomes can be added. We recommend to run it on a machine that has at least 8Gb of memory and i7 processor.  The guest OS is Ubuntu Server 15.04. After installation you can open http://localhost:8080/ in your web browser. Default login/password is biowardrobe/biowardrobe for both OS and BioWardrobe web.
+
+h2. Setup VirtualBox
+
+h3. Step 1
+
+p(. Install "VirtualBox":http://virtualbox.org/  (useful "manual":https://www.virtualbox.org/manual/ch01.html).
+
+h3. Step 2
+
+p(. Download BioWardrobe "image":https://docs.google.com/uc?id=0B9TEqItGKxioMl9wb1cxSVJaYjA&export=download and unzip it
+
+h3. Step 3
+
+p(. Add existing image into VirtualBox. Choose "Machine->Add" in the menu.
+
+!{width:50%;height:50%}.Fig1.png!
+
+h2. Run BioWardrobe
+
+!{width:50%;height:50%}.Fig2.png!
+
+h2. Accessing Biowardrobe 
+ 
+After installation you can open http://localhost:8080/ in your web browser. Default login/password is biowardrobe/biowardrobe for both OS and BioWardrobe web.
+
+
+h1. Troubleshooting
+
+h2. Changing Port
+
+p(. You can change default 8080 port if it is used by other programs.
+
+!{width:30%;height:30%}.Fig3.png!
+!{width:30%;height:30%}.Fig4.png!
+
+h2. Virtual Machine does not start
+
+p(. If Virtual Box produces an error saying that VT-x (virtualization) is disabled in BIOS, you need to enable it. 
+
+!{width:40%;height:40%}.Fig5.png!
+
+p(. To enable VTX, restart the computer and hold the Del or F10 key to enter BIOS. Virtualization can be found under Security or Advanced headings in BIOS parameters.
