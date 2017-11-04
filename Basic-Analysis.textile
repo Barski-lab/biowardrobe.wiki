@@ -159,7 +159,6 @@ The “get fasta” button can be used to obtain sequence located within X bases
 http://meme.nbcr.net/meme/doc/meme-chip.html 
 http://melina2.hgc.jp/public/index.html 
 
-{{include(Basic_Analysis_R_Tab)}}
 h2. R Tab
 
 <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/R_Fig1.png" height="100%" width="100%">
