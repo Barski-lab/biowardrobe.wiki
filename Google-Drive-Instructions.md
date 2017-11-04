@@ -1,0 +1,2 @@
+You need to enter a direct link to file. To check if the link is direct, post the link into the browser, it should start downloading.
+In Google Drive, download link looks like: https://drive.google.com/uc?export=download&confirm=QWlZ&id=0B4Xy_F6OKl9ob3hfRzBCc0VFNGz
