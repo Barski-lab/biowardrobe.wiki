@@ -55,7 +55,7 @@ h2. Virtual Machine
 
 p(. VirtualBox image is provided for those who would like to try BioWardrobe without a hassle of actually installing it.
 
-p(<>. &nbsp;&nbsp;[[VirtualBox Instructions|Install_VirtualBox_image]]
+p(<>. &nbsp;&nbsp;[[VirtualBox Instructions]]
 
 h2. Support & getting help
 
