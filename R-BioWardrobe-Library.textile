@@ -1,0 +1,101 @@
+h2. Installation
+
+p(. Installation guide can be found at [[Install_R_Wardrobe_Library|Install R Wardrobe Library]]
+
+h2. Load library
+
+In R type
+<pre><code class="bash">
+library("wardrobe")
+</code></pre>
+
+To access a dataset call @wardrobe@ function with an experiment id argument, for instance
+
+<pre><code class="bash">
+experiment<-wardrobe(id=1000)
+</code></pre>
+
+h2. Usage
+
+<pre><code class="bash">
+wardrobe(id, lazzy = T, config = "/etc/wardrobe/wardrobe")
+</code></pre>
+
+h2. Arguments
+
+* id - a single ID or a vector of IDes. ID can be a number or UID string. Wardrobe function searches data for provided ID in preliminary analysis table if no success it looks for a data in advanced analysis table
+* lazzy - T/F - if FALSE wardrobe function searches data in advanced analysis table only [default is TRUE looks in both]
+* config - path to wardrobe config file
+
+h2. Value
+
+The @wardrobe@ function with an integer or a vector argument returns a list of lists [@wardrobe(c(100,101,102))@]. The outer list groups results from each experiment data. Each inner list contains next elements:
+
+* $ uid         :experiment internal UID - string
+* $ isRNA       :numeric 1/0, if 1 it is a RNA-Seq experiment
+** RNA-Seq specific
+*** $ dataseti    :'data.frame' - table with RPKM values counted against isoforms
+*** $ datasetg    :'data.frame' - table with RPKM values counted against genes
+*** $ datasetc    :'data.frame' - table with RPKM values counted against common transcription start sites
+** DNA-Seq specific
+*** $ dataset  :'data.frame' - MACS output table
+* $ fragmentsize :numeric - ChIP-Seq library fragment size which was used in calculations
+* $ isPair      :  1/0 - 1 if it is pair-end experiment
+* $ isDUTP      : 1/0 - 1 if it is dUTP experiment
+* $ tagsmapped  :integer - the number of tags mapped to the reference genome
+* $ db          :string - UCSC database name mm10/hg19/rn5/xenTro3/...
+* $ annotation  :string - UCSC annotation table, for instance "refGene", one can select data from @experiment$db.experiment$annotation@ to view an annotation for the reference genome
+* $ alias       :string - a short experiment name
+* $ bamfile     :string - whole path to the bam file
+* $ fastgz      :string - whole path to the fastq bzipped file
+
+Example of usage (RNA-Seq experiment):
+
+<pre><code class="bash">
+> experiment<-wardrobe(id=1000)
+> str(experiment[[1]])
+List of 16
+ $ uid         : chr "Zxf5650b-XXXX-11e3-1111-ac162d784869"
+ $ fragmentsize: num 0
+ $ isRNA       : num 1
+ $ isPair      : num 0
+ $ isDUTP      : num 0
+ $ tagsmapped  : int 15731616
+ $ etype       : chr "RNA-Seq"
+ $ author      : chr "Andrey, Kartashov"
+ $ db          : chr "mm10"
+ $ annotation  : chr "refGene_2013"
+ $ alias       : chr "Small experiment description"
+ $ bamfile     : chr "/wardrobe/RAW-DATA/Zxf5650b-XXXX-11e3-1111-ac162d784869/Zxf5650b-XXXX-11e3-1111-ac162d784869.bam"
+ $ fastgz      : chr "/wardrobe/RAW-DATA/Zxf5650b-XXXX-11e3-1111-ac162d784869/Zxf5650b-XXXX-11e3-1111-ac162d784869.fastq.bz2"
+ $ dataseti    :'data.frame':	31213 obs. of  8 variables:
+  ..$ refseq_id: chr [1:31213] "NM_008866" "NM_001159750" "NM_011541" "NM_001159751" ...
+  ..$ gene_id  : chr [1:31213] "Lypla1" "Tcea1" "Tcea1" "Tcea1" ...
+  ..$ chrom    : chr [1:31213] "chr1" "chr1" "chr1" "chr1" ...
+  ..$ txStart  : int [1:31213] 4807893 4857694 4857694 4858328 5083173 5588493 5588493 6214662 6359331 6487231 ...
+  ..$ txEnd    : int [1:31213] 4846735 4897909 4897909 4897909 5162549 5606133 5606133 6276104 6394731 6860940 ...
+  ..$ strand   : chr [1:31213] "+" "+" "+" "+" ...
+  ..$ TOT_R_0  : num [1:31213] 1229 376 377 0 242 ...
+  ..$ RPKM_0   : num [1:31213] 32.11 8.98 8.99 0 7.78 ...
+ $ datasetg    :'data.frame':	23471 obs. of  8 variables:
+  ..$ refseq_id: chr [1:23471] "NR_038165,NR_038166" "NR_038186" "NM_021446" "NR_027970" ...
+  ..$ gene_id  : chr [1:23471] "0610005C13Rik" "0610007N19Rik" "0610007P14Rik" "0610008F07Rik" ...
+  ..$ chrom    : chr [1:23471] "chr7" "chr15" "chr12" "chr2" ...
+  ..$ txStart  : int [1:23471] 45567795 32240568 85815455 163493804 80686375 51685385 4817608 120348678 38250249 176619933 ...
+  ..$ txEnd    : int [1:23471] 45575176 32244662 85824545 163541721 80692466 51688634 4827659 120351190 38262629 176636319 ...
+  ..$ strand   : chr [1:23471] "-" "-" "-" "-" ...
+  ..$ TOT_R_0  : num [1:23471] 4 7 28 0 40 ...
+  ..$ RPKM_0   : num [1:23471] 0.227 0.3 1.502 0 2.708 ...
+ $ datasetc    :'data.frame':	26049 obs. of  8 variables:
+  ..$ refseq_id: chr [1:26049] "NM_008866" "NM_001159750,NM_011541" "NM_001159751" "NM_133826" ...
+  ..$ gene_id  : chr [1:26049] "Lypla1" "Tcea1" "Tcea1" "Atp6v1h" ...
+  ..$ chrom    : chr [1:26049] "chr1" "chr1" "chr1" "chr1" ...
+  ..$ txStart  : int [1:26049] 4807893 4857694 4858328 5083173 5588493 6214662 6359331 6487231 6730051 7088920 ...
+  ..$ txEnd    : int [1:26049] 4846735 4897909 4897909 5162549 5606133 6276104 6394731 6860940 6860940 7173628 ...
+  ..$ strand   : chr [1:26049] "+" "+" "+" "+" ...
+  ..$ TOT_R_0  : num [1:26049] 1229 753 0 242 0 ...
+  ..$ RPKM_0   : num [1:26049] 32.11 17.97 0 7.78 0 ...
+</pre>
+
+
+
