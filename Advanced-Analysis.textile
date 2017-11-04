@@ -42,21 +42,22 @@ p(. In order to create gene sets, DESeq results can be filtered using parameters
 h2. Average Tag Density Profiles and Heatmaps
 
 p(. To compare the chromatin environment between gene sets using tag density profiles, select the “ATDP & Heatmaps” option in the Project designer window. Gene sets that were created as specified in the Differential Gene Expression and Gene Sets section of this guide are already present in this view. ChIP-Seq datasets can be added to the project in a manner similar to how RNA-Seq data are added (see Differential Gene Expression and Gene Sets section of this guide). To create average tag density profiles from an available gene set, select the graph icon of that gene set. 
-!{width:400px}.Fig1.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/at_Fig1.png" width="400px">
+
 
 p(. In the Average Tag Density settings window, the graphs can be set up in the “ATDP input” area by providing the name for the graph as a whole and a combination of gene set, ChIP-Seq dataset and line name for each plotted line.
 
 p(. The graph will be calculated in a few minutes and can be viewed by pressing the magnifier icon.
 
 p(. Whether the level of modification (tag density) between gene sets is significantly different can be ascertained using the MWW test: highlight the area where you want to compare tag density and confirm the area dimensions in the next window. 
-!{width:500px}.Fig2.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/at_Fig2.png" width="500px">
 
 p(. The resulting box-plot will show the tag density distribution between groups and MWW-based p-values.
-!{width:500px}.Fig3.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/at_Fig3.png" width="500px">
 
 p(. Other tabs in the Average Tag Density Profile tab of the Project Designer window will show a similar graph for the gene body and tag density heatmaps. 
-!{width:500px}.Fig4.png!
-!{width:500px}.Fig5.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/at_Fig4.png" width="500px">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/at_Fig5.png" width="500px">
 
 p(. In the heatmaps, ordering of genes and the color scale can be adjusted using buttons above the graphs.
 
