@@ -88,8 +88,7 @@ If doing multiple comparisons, make sure to set them up in the same direction.
 
 h2. R language
 
-!{width:350px}.Fig1.png!
-!{width:500px}.Fig2.png!
-!{width:300px}.Fig2_1.png!
-!{width:500px}.Fig3.png!
-
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/r_Fig1.png" width="350px">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/r_Fig2.png" width="500px">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/r_Fig2_1.png" width="300px">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/aa/r_Fig3.png" width="500px">
