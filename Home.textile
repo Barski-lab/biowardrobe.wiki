@@ -27,10 +27,10 @@ h2. Features
 ** Mapping NGS data by "Bowtie":http://bowtie-bio.sourceforge.net/index.shtml / "STAR":https://github.com/alexdobin/STAR/releases
 ** [[Quality Control|Basic-Analysis#quality-control-tab]]
 *** "FASTX-Toolkit":http://hannonlab.cshl.edu/fastx_toolkit/
-*** [[Base Frequency|Basic-Analysis#base-frequency-plot]]/[[QC plot|Preliminary-Analysis#QC-plot]]
-*** [[Alignment Statistics|Basic_Analysis#Alignment-Statistics]]
-** [[Calculating RPKMs|Basic_Analysis#RPKM-list-Tab]] for RNAs (source:src/reads-counting)
-** [[Finding islands of enrichment|Basic_Analysis#Islands-list-Tab]] for ChIPs with "MACS2":https://github.com/taoliu/MACS/tree/master/MACS2 each island assigned to a gene and region upstream/promoter/exon/intron/intergenic
+*** [[Base Frequency|Basic-Analysis#base-frequency-plot]]/[[QC plot|Basic-Analysis#qc-plot]]
+*** [[Alignment Statistics|Basic-Analysis#alignment-statistics]]
+** [[Calculating RPKMs|Basic-Analysis#rpkm-list-tab]] for RNAs (source:src/reads-counting)
+** [[Finding islands of enrichment|Basic-Analysis#islands-list-tab]] for ChIPs with "MACS2":https://github.com/taoliu/MACS/tree/master/MACS2 each island assigned to a gene and region upstream/promoter/exon/intron/intergenic
 *** [[Islands distribution plot by regions|Basic-Analysis#islands-distribution-tab]]
 *** [[Dynamic data filtering|Basic-Analysis#islands-list-tab]]
 *** Nucleotide sequence of islands can be saved in [[fasta format|Basic-Analysis#islands-list-tab]]
