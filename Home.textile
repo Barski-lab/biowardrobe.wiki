@@ -35,7 +35,7 @@ h2. Features
 *** [[Dynamic data filtering|Basic_Analysis#Islands-list-Tab]]
 *** Nucleotide sequence of islands can be saved in [[fasta format|Basic_Analysis#Islands-list-Tab]]
 ** Upload to the local copy of "UCSC genome browser":http://genome.ucsc.edu/admin/mirror.html
-** Customizable analysis with R: [[default and custom/editable|Basic_Analysis_R_Tab]] "R":http://www.r-project.org 
+** Customizable analysis with R: [[https://github.com/Barski-lab/biowardrobe/wiki/Basic-Analysis#r-tab|default and custom/editable]] "R":http://www.r-project.org 
 * User-directed [[Advanced analysis]]
 ** Differential gene expression analysis with "DESeq":http://bioconductor.org/packages/release/bioc/html/DESeq.html / "DESeq2":http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html
 ** Differential binding analysis "MANorm":http://bcb.dfci.harvard.edu/~gcyuan/MAnorm/MAnorm.htm
