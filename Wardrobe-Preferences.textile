@@ -18,4 +18,6 @@ h2. User Management
 
 p(. To add a user, go to Wardrobe>Users and groups. There will be the list of users from your laboratory. Here laboratory administrators can add users and reset their Wardrobe and CCHMC core facility passwords.
 
+h2. Wardrobe Preferences
+
 <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/WardrobeSettings.png" align="left" height="100%" width="100%">
