@@ -1,6 +1,6 @@
 h2. Installation
 
-p(. Installation guide can be found at [[Install_R_Wardrobe_Library|Install R Wardrobe Library]]
+p(. Installation guide can be found at [[Install R Wardrobe Library]]
 
 h2. Load library
 
