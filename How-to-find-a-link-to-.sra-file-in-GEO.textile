@@ -1,10 +1,8 @@
-h1. How to find a link to sra file in GEO
-
 h2. Apple users: You cannot use Safari to get an ftp link. Please use Firefox or Chrome.
 
 h2. 1. Find a record:
 
-h3. Go to GEO datasets: http://www.ncbi.nlm.nih.gov/gds
+Go to GEO datasets: http://www.ncbi.nlm.nih.gov/gds
 Search for you transcription factor or tissue (e.g. STAT5 ChIP-Seq or T cell RNA-seq). This will search for both series (GSEXXX) of samples  and individual samples (GSMXXX).
 ......................................................................................................................
 
@@ -19,13 +17,13 @@ If you identified series you need to enter samples within series one by one. Her
 
 h2. 2. Find information about the experiment (Optional - you may also find it in the original paper or GEO metadata). 
 
-h3. Click the link to SRA at the bottom of the page:
+Click the link to SRA at the bottom of the page:
 ......................................................................................................................
 
 !geo3.png!
 ......................................................................................................................
 
-h3. On the SRA page pay attention to information about sample and library (green). This will help you fill in some of the fields on the input form. Pay particular attention to the layout (single read or paired end) and library construction protocol (for RNA-Seq: unstranded or stranded/dUTP). This information should go into Experiment type field. 
+On the SRA page pay attention to information about sample and library (green). This will help you fill in some of the fields on the input form. Pay particular attention to the layout (single read or paired end) and library construction protocol (for RNA-Seq: unstranded or stranded/dUTP). This information should go into Experiment type field. 
 
 ......................................................................................................................
 
@@ -42,7 +40,7 @@ Click the link to go to ftp server(red).
 ......................................................................................................................
 
 
-h3. This will take you to the list of folders that contain the data. Left click the folder name. 
+This will take you to the list of folders that contain the data. Left click the folder name. 
 
 ......................................................................................................................
 !geo8.png!
@@ -50,11 +48,11 @@ h3. This will take you to the list of folders that contain the data. Left click 
 
 
 
-h3. Right click and copy the link to the .sra file and paste it to the URL field in BioWardrobe. If more than one link is present, copy each link and paste them into the URL field. Separate links with a semicolon (;).
+Right click and copy the link to the .sra file and paste it to the URL field in BioWardrobe. If more than one link is present, copy each link and paste them into the URL field. Separate links with a semicolon (;).
 
 ......................................................................................................................
 !geo5.png!
 ......................................................................................................................
 
-h3. IMPORTANT: Link to a file looks like this: ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR771/SRR771228/SRR771228.sra and ends with ".sra"
+IMPORTANT: Link to a file looks like this: ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR771/SRR771228/SRR771228.sra and ends with ".sra"
 Not like this: ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR771/SRR771228 (this is a link to an ftp folder that contains the file).
