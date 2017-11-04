@@ -150,7 +150,7 @@ p(. The table can be sorted, searched and filtered by clicking on the appropriat
 
 h2. Islands list Tab
 
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig14.png" height="80%" width="80%">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig14.png" height="100%" width="100%">
 
 p(.  &nbsp;&nbsp;The Islands list tab appearss for DNA-Seq type records and shows the list of islands as detected by MACS2, statistics and the nearest gene. Islands are classified (“region” column) as intersecting with promoter, upstream (less than 20 kb), exon, intron or intergenic regions (in this order). The promoter radius can be adjusted; click the “apply” button after changes in the promoter size are made. This will also modify the peak distribution plot in the Island Distribution tab (see below). 
 &nbsp;&nbsp;If an island has multiple “summits” each summit coordinate (“start” and “end”) is shown as a separate row together with the position of the whole island (“txStart” and “txEnd”). Checking the “Show uniq islands?” box will show each island (start and end position; “txStart” and “txEnd”) only once and will not show summits. The “Jump” button opens the genome browser tab on the selected island. The “Save” button allows the table to be downloaded in .csv format.  
@@ -163,12 +163,12 @@ http://melina2.hgc.jp/public/index.html
 
 h2. Average Tag Density Tab
 
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig11.png" height="80%" width="80%">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig11.png" height="100%" width="100%">
 
 p(. The Average Tag Density tab displays for DNA-Seq type records and shows the average tag density profile around all annotated TSS. Such graphs can be used to estimate the success of ChIP-Seq type experiments for some histone modifications (e.g. H3K4me).
 
 h2. Islands Distribution Tab
 
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig12.png" height="80%" width="80%">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig12.png" height="100%" width="100%">
 
 p(. The Islands Distribution tab displays for DNA-Seq type records and shows distribution of islands between upstream, promoter, exon, intron and intergenic regions (in this order left to right). Area definitions in relation to the TSS are shown above the diagram for the upstream and promoter regions. The number and percentage of island counts per region are shown on each region in the diagram.
