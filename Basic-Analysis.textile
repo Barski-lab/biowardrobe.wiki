@@ -2,7 +2,7 @@ p(. Use the Experiments window to perform basic data analysis and view the resul
 
 <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig1.png" height="30%" width="30%">
 
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig2.png" height="80%" width="80%">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig2.png" height="100%" width="100%">
 
 p(. The Experiments table shows all the records created by or shared with the user’s laboratory. The datasets can be filtered by many variables, such as folder, owner and experiment type. The table shows the unique dataset identification number (“#”) and owner of the record (“Author”), description parameters (“Genome”, “Type”, “Cells/Condition”, “Alias”) and some mapping statistics in the form of a pie chart (“Mapping statistics”). Pictograms show the status of the record: downloading stage ( <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/data_new.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/data_copy.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/data_ok.png"> ) and processing stage ( <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/gear_new.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/gear_run.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/gear_ok.png"> ). Please note that the status is updated every 10 minutes and that the system will not start downloading the record immediately. Depending on the number of new records entered at the same time, the records will have to wait in the queue for download or analysis.
 
@@ -32,10 +32,10 @@ h4. *General info tab*
 The following parameters in "General info" tab are needed to describe your sample: Cells, Conditions, Genome Type, Experiment Type, Fragmentation and Experiment Date. Donor field is not in use currently, but will be used for paired statistical analysis in the future.
 **** Parameters for RNA-Seq or ChIP-Seq
 ****# Genome Type
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig5.png" height="80%" width="80%">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig5.png" height="60%" width="60%">
 Select the genome to which the data will be mapped: Use the “+ spike” option only if you are using ERCC controls for RNA-Seq.
 ****# Experiment Type 
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig6.png" height="80%" width="80%">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig6.png" height="60%" width="60%">
 ****** Select DNA-Seq for ChIP-Seq, DNase-Seq, MNase-Seq and all other experiments in which the data need to be mapped to the genome; select RNA-Seq for experiments in which mapping to a transcriptome is preferred. 
 ****** Select paired-end (“pair”) or single read. If paired-end read is selected, BioWardrobe will expect to match two FASTQ files from core or one SRA from external source. If the stranded RNA-Seq protocol was used, please select “dUTP”, as this will affect RPKM calculations.
 ****# Fragmentation 
@@ -46,7 +46,7 @@ When you choose "DNA-Seq" or "DNA-Seq pair" as an "Experiment type" additional p
 ***** Antibody
 Select your ChIP antibody or other protocol (e.g. DNaseI). This selection will affect the pipeline parameters and island calling (e.g. narrow peaks vs. broad peaks in MACS). The pipelines and parameters for each antibody can be set up in the antibody catalog by laboratory-level administrators. You can also add antibody catalog # for your records.
 ***** Background/Controls/Input
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig4_1.png" height="80%" width="80%">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig4_1.png" height="60%" width="60%">
 If you want MACS2 to use an input library as a control during peak calling, you can specify the control record using the drop down menu. This menu contains all samples that has been designated as controls. You can designate a sample to be used as a control using a checkmark on the right. When adding control to a record that has already been processed, remember to click the “Force to repeat analysis” checkmark on the advanced tab and click Save.
 *** "Experiment Arrangement" fieldset: 
 ***# Experiment’s short name: 
@@ -77,7 +77,7 @@ You can enter protocol information and notes (including images and hyperlinks) i
 
 h4. *Advanced tab*
 
-!{width:40%;height:40%;padding: 10px;}.Fig7.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig7.png" height="50%" width="50%">
 *** Experiment additional info, ChIP-seq specific parameters:
 Confirm or select the expected fragment size (“Expected Fragment Size”). In some cases, MACS does not determine the fragment size correctly. In these cases, you can force it to use the fragment size that you select by checking the “Force to use this fragment size?” box.
 Selecting the “Remove duplicates?” box will remove coincident reads (pairs of reads that start and end at the same position on the same strand) after alignment and before analysis.
@@ -91,7 +91,7 @@ h3. Step 4 - Click “Save”
 
 h2. Quality Control Tab
 
-!{width:70%;height:70%;padding: 10px;}.Fig8.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig8.png" height="90%" width="90%">
 
 p(. Quality Control Tab can be divided into three groups of information Alignment Statistics, Base frequency plot and QC plot.
 
@@ -121,13 +121,13 @@ p(. In the case of single read sequencing *fragment size* is estimated by MACS (
 
 h4. Base frequency plot
 
-!{width:70%;height:70%;padding: 10px;}.Fig10.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig10.png" height="90%" width="90%">
 
 p(. “Base frequency plot” shows how often each base is present at each position of the read. Spikiness of the base frequency plot can help detect adapter contamination during library construction. The ratio of CG/AT can also indicate the presence of DNA contamination – in the human genome, the CG/AT is ~60/40, whereas in the human transcriptome, it is closer to ~50/50.
 
 h4. QC plot
 
-!{width:70%;height:70%;padding: 10px;}.Fig9.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig9.png" height="80%" width="80%">
 p(. The “QC” box plot shows the distribution of Phred quality scores for each base as reported in the FASTQ file.
 
 h3. Download BAM file
@@ -136,13 +136,13 @@ p(. “File link” can be used to download the read mapping data (.bam) for use
 
 h2. Genome browser Tab
 
-!{width: 60%; height:60%; padding: 10px;}.Fig13.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig13.png" height="80%" width="80%">
 
 p(. The data are displayed on the genome browser as coverage per million reads. For single-read DNA-Seq, coverage is calculated after extending the reads to the estimated fragment size. For pair-end reads, actual fragment sizes are used. Islands identified by MACS are shown under the signal track. For RNA-Seq, actual coverage by reads is used. For stranded RNA-Seq, reads mapping to the top and bottom strand are shown separately. Please note that for the dUTP method, the reads will map to the opposite strand.
 
 h2. RPKM list Tab
 
-!{width: 50%; height:50%; padding: 10px;}.Fig15.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig15.png" height="80%" width="80%">
 
 p(. The RPKM tab displays for RNA-Seq type records and shows RPKM values for genes or isoforms. Total read number can also be shown (select the drop-down menu of one of the columns>Columns>TOT_R). Values are initially determined by our algorithm for each RefSeq by isoform; however, they can also be summed up for common TSS (for promoter activity studies, e.g. average tag density profiles) and for genes (for functional analysis, e.g. GO) using the drop-down menu. 
 
@@ -150,7 +150,7 @@ p(. The table can be sorted, searched and filtered by clicking on the appropriat
 
 h2. Islands list Tab
 
-!{width: 60%; height:60%; padding: 10px;}.Fig14.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig14.png" height="80%" width="80%">
 
 p(.  &nbsp;&nbsp;The Islands list tab appearss for DNA-Seq type records and shows the list of islands as detected by MACS2, statistics and the nearest gene. Islands are classified (“region” column) as intersecting with promoter, upstream (less than 20 kb), exon, intron or intergenic regions (in this order). The promoter radius can be adjusted; click the “apply” button after changes in the promoter size are made. This will also modify the peak distribution plot in the Island Distribution tab (see below). 
 &nbsp;&nbsp;If an island has multiple “summits” each summit coordinate (“start” and “end”) is shown as a separate row together with the position of the whole island (“txStart” and “txEnd”). Checking the “Show uniq islands?” box will show each island (start and end position; “txStart” and “txEnd”) only once and will not show summits. The “Jump” button opens the genome browser tab on the selected island. The “Save” button allows the table to be downloaded in .csv format.  
@@ -163,12 +163,12 @@ http://melina2.hgc.jp/public/index.html
 
 h2. Average Tag Density Tab
 
-!{width: 60%; height:60%; padding: 10px;}.Fig11.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig11.png" height="80%" width="80%">
 
 p(. The Average Tag Density tab displays for DNA-Seq type records and shows the average tag density profile around all annotated TSS. Such graphs can be used to estimate the success of ChIP-Seq type experiments for some histone modifications (e.g. H3K4me).
 
 h2. Islands Distribution Tab
 
-!{width: 60%; height:60%; padding: 10px;}.Fig12.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig12.png" height="80%" width="80%">
 
 p(. The Islands Distribution tab displays for DNA-Seq type records and shows distribution of islands between upstream, promoter, exon, intron and intergenic regions (in this order left to right). Area definitions in relation to the TSS are shown above the diagram for the upstream and promoter regions. The number and percentage of island counts per region are shown on each region in the diagram.
