@@ -2,25 +2,25 @@ h1. Basic Analysis
 
 p(. Use the Experiments window to perform basic data analysis and view the results (Data & Analysis>Experiments).
 
-!{width:20%;height:20%;padding: 10px;}.Fig1.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig1.png" height="30%" width="30%">
 
-!{width:70%;height:70%;padding: 10px;}.Fig2.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig2.png" height="80%" width="80%">
 
-p(. The Experiments table shows all the records created by or shared with the user’s laboratory. The datasets can be filtered by many variables, such as folder, owner and experiment type. The table shows the unique dataset identification number (“#”) and owner of the record (“Author”), description parameters (“Genome”, “Type”, “Cells/Condition”, “Alias”) and some mapping statistics in the form of a pie chart (“Mapping statistics”). Pictograms show the status of the record: downloading stage ( !data_new.png!, !data_copy.png!, !data_ok.png! ) and processing stage ( !gear_new.png!, !gear_run.png!, !gear_ok.png! ). Please note that the status is updated every 10 minutes and that the system will not start downloading the record immediately. Depending on the number of new records entered at the same time, the records will have to wait in the queue for download or analysis.
+p(. The Experiments table shows all the records created by or shared with the user’s laboratory. The datasets can be filtered by many variables, such as folder, owner and experiment type. The table shows the unique dataset identification number (“#”) and owner of the record (“Author”), description parameters (“Genome”, “Type”, “Cells/Condition”, “Alias”) and some mapping statistics in the form of a pie chart (“Mapping statistics”). Pictograms show the status of the record: downloading stage ( <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/data_new.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/data_copy.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/data_ok.png"> ) and processing stage ( <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/gear_new.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/gear_run.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/gear_ok.png"> ). Please note that the status is updated every 10 minutes and that the system will not start downloading the record immediately. Depending on the number of new records entered at the same time, the records will have to wait in the queue for download or analysis.
 
-p(. Records can be viewed, duplicated or deleted using the three pictograms in the last column ( !table2_view.png!, !tables.png!, !table_row_delete.png! ). Unneeded records can be deleted by clicking the delete icon !table_row_delete.png!.
+p(. Records can be viewed, duplicated or deleted using the three pictograms in the last column ( <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/table2_view.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/tables.png">, <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/table_row_delete.png"> ). Unneeded records can be deleted by clicking the delete icon <img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/table_row_delete.png">.
 
 h2. Adding Experiment Record
 
 h3. Step 1 - Open Experiments
 
 Go to Data & Analysis>Experiments. 
-!{width:20%;height:20%;padding: 10px;}.Fig1.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig1.png" height="30%" width="30%">
 
 h3. Step 2 - Open Experiment Window
 
 Press the “New” button in the toolbar of "Laboratory data" window. 
-!{width:35%;height:35%;padding: 10px;}.Fig3.png!
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/ba/Fig3.png" height="50%" width="50%">
 _Tip_: If the record to be entered is similar to one that already exists, it can be created by clicking the “Duplicate record” icon !tables.png! located in the last column of the table. 
 
 h3. Step 3 - Fill in the Experiment form 
