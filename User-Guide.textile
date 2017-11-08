@@ -54,13 +54,13 @@ h2. [[Basic Analysis]]
 
 h2. [[Advanced Analysis]]
 
-* [[Advanced_Analysis#Differential Gene Expression and Gene Sets|Differential Gene Expression and Gene Sets]]
-* [[Advanced_Analysis#Average Tag Density Profiles and Heatmaps|Average Tag Density Profiles and Heatmaps]]
-* [[Advanced_Analysis#Differential ChIP-Seq Enrichment - MANorm|Differential ChIP-Seq Enrichment - MANorm]]
+* [[Differential Gene Expression and Gene Sets|Advanced-Analysis#differential-gene-expression-and-gene-sets]]
+* [[Average Tag Density Profiles and Heatmaps|Advanced-Analysis#average-tag-density-profiles-and-heatmaps]]
+* [[Differential ChIP-Seq Enrichment - MANorm|Advanced-Analysis#differential-chip-seq-enrichment-manorm|]]
 
-h2. [[Wardrobe_Settings|Wardrobe Settings]]
+h2. [[Wardrobe Settings|Wardrobe-Preferences]]
 
-* [[Wardrobe_Settings#Personal Settings|Personal Settings]]
-* [[Wardrobe_Settings#Folders|Folders]]
-* [[Wardrobe_Settings#Catalogs|Catalogs]]
-* [[Wardrobe_Settings#User Management|User Management]]
+* [[Personal Settings|Wardrobe-Preferences#personal-settings]]
+* [[Folders|Wardrobe-Preferences#folders]]
+* [[Catalogs|Wardrobe-Preferences#catalogs]]
+* [[User Management|Wardrobe-Preferences#user-management]]
