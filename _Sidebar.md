@@ -1,5 +1,23 @@
-* [Home](https://github.com/Barski-lab/biowardrobe/wiki)
   * [Installation](https://github.com/Barski-lab/biowardrobe/wiki/Installing-BioWardrobe)
   * [User Guide](https://github.com/Barski-lab/biowardrobe/wiki/User-Guide)
     * [Basic Analysis](https://github.com/Barski-lab/biowardrobe/wiki/Basic-Analysis)
-    * [Advanced Analysis](https://github.com/Barski-lab/biowardrobe/wiki/Advanced-Analysis)
+      * [[Basic Analysis Adding Experiment|Basic-Analysis#adding-experiment-record]]
+        * [[How to find a link to .sra file in GEO]]
+      * [[Quality Control Tab|https://github.com/Barski-lab/biowardrobe/wiki/Basic-Analysis#quality-control-tab]]
+        * [[RNA-Seq|Basic-Analysis#rna-seq]]
+        * [[ChIP-Seq|Basic-Analysis#dna-seq]]
+      * [[Genome browser Tab|Basic-Analysis#genome-browser-tab]]
+      * [[RPKM list Tab|Basic-Analysis#rpkm-list-tab]]
+      * [[Islands list Tab|Basic-Analysis#islands-list-tab]]
+      * [[R Tab|Basic-Analysis#r-tab]]
+      * [[Average Tag Density Tab|Basic-Analysis#average-tag-density-tab]]
+      * [[Islands Distribution Tab|Basic-Analysis#islands-distribution-tab]]
+    * [[Advanced Analysis]]
+      * [[Differential Gene Expression and Gene Sets|Advanced-Analysis#differential-gene-expression-and-gene-sets]]
+      * [[Average Tag Density Profiles and Heatmaps|Advanced-Analysis#average-tag-density-profiles-and-heatmaps]]
+      * [[Differential ChIP-Seq Enrichment - MANorm|Advanced-Analysis#differential-chip-seq-enrichment-manorm|]]
+    * [[Wardrobe Settings|Wardrobe-Preferences]]
+      * [[Personal Settings|Wardrobe-Preferences#personal-settings]]
+      * [[Folders|Wardrobe-Preferences#folders]]
+      * [[Catalogs|Wardrobe-Preferences#catalogs]]
+      * [[User Management|Wardrobe-Preferences#user-management]]
