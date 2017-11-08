@@ -69,7 +69,7 @@ The file should be copied to wardrobe upload share, for instance, \\EMS\WARDROBE
 
 h4. [[How to find a link to .sra file in GEO]]
 
-p((. The full instructions can be found [[How to find a link to .sra file in GEO| here]]
+p((. The full instructions can be found [[How to find a link to .sra file in GEO]]
 
 h4. *Protocol and Notes tabs* 
 
