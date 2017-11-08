@@ -16,9 +16,9 @@ h2. Documentation
 h2. Publications
 
 * Kartashov, Andrey V., and Artem Barski. "BioWardrobe: an integrated platform for analysis of epigenomics and transcriptomics data." _Genome Biology_ 16.1 (2015): 158.
-http://www.genomebiology.com/2015/16/1/158
+"Journal":http://www.genomebiology.com/2015/16/1/158
 
-* "Papers using BioWardrobe in PubMed":http://www.ncbi.nlm.nih.gov/sites/myncbi/artem.barski.1/collections/48977351/public/ .
+* "Papers using BioWardrobe in PubMed":http://www.ncbi.nlm.nih.gov/sites/myncbi/artem.barski.1/collections/48977351/public/ 
 
 h2. Features 
 
