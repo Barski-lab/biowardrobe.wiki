@@ -61,7 +61,6 @@ Enter a filename or a code that will allow Wardrobe to find and download the fil
 ***# Direct link: 
 Please enter a URL for the file. The URL must end with the file name and extension. Wardrobe can process .fastq and .sra files that are uncompressed or compressed with .gz, .bz2, or .zip. Currently, .tgz files cannot be processed. If there are several files (e.g. sequencing data from several lanes), the URLs can be separated by semicolons (;). For paired-end data, the URLs for the first and second FASTQ should be separated by semicolons. *Currently, paired-end data coming from several lanes require manual processing. [[How to find a link to .sra file in GEO]]
 [[Dropbox Instructions]]
-
 ***# Server upload directory: 
 The file should be copied to wardrobe upload share, for instance, \\EMS\WARDROBE-UPLOAD). After copying file, enter file name in the URL field.
 ***** Windows users go to Tools>Map network drive in Windows explorer.
