@@ -66,9 +66,9 @@ The file should be copied to wardrobe upload share, for instance, \\EMS\WARDROBE
 ***** Windows users go to Tools>Map network drive in Windows explorer.
 ***** Mac users go to finder, press command+k (In menu choose "Go -> Connect to Server")  and type smb:\\EMS\WARDROBE-UPLOAD
 
-h4. [[How to find a link to .sra file in GEO]]
+h4. [How to upload data from GEO]]
 
-p((. The full instructions can be found [[How to find a link to .sra file in GEO]]
+p((. The full instructions can be found [[How to upload data from GEO]]
 
 h4. *Protocol and Notes tabs* 
 
