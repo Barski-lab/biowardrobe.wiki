@@ -1,4 +1,4 @@
-h2. Apple users: You cannot use Safari to get an ftp link. Please use Firefox or Chrome.
+
 
 h2. 1. Find a record:
 
