@@ -2,7 +2,7 @@
   * [User Guide](https://github.com/Barski-lab/biowardrobe/wiki/User-Guide)
     * [Basic Analysis](https://github.com/Barski-lab/biowardrobe/wiki/Basic-Analysis)
       * [[Basic Analysis Adding Experiment|Basic-Analysis#adding-experiment-record]]
-        * [[How to find a link to .sra file in GEO]]
+        * [[How to upload data from GEO]]
       * [[Quality Control Tab|https://github.com/Barski-lab/biowardrobe/wiki/Basic-Analysis#quality-control-tab]]
         * [[RNA-Seq|Basic-Analysis#rna-seq]]
         * [[ChIP-Seq|Basic-Analysis#dna-seq]]
