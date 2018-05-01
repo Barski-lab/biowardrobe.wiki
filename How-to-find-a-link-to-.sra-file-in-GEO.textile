@@ -37,11 +37,11 @@ On the SRA page pay attention to information about sample and library (green). T
 h2. 3. Find the SRR accession numbers for the experiment and list them in the BioWardrobe's URL field.
 
 SRR numbers are listed on the same page, below. Some experiments will have more than a single SRR accession indicating that they we sequenced on different runs (Blue box) .
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/geo/SRRlist.png">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/geo/srrlist.png">
 
 In this case, list all the SRR numbers separating them by space:
 
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/geo/geoData-source.png">
+<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/geo/geodata-source.png">
 
 
 
