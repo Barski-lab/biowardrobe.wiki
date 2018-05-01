@@ -41,7 +41,7 @@ h2{color:#196797}. Abbreviations
 h2. [[Basic Analysis]]
 
 * [[Basic Analysis|Basic-Analysis#adding-experiment-record]]
-** [[How to find a link to .sra file in GEO]]
+** [[How to upload data from GEO]]
 * [[Quality Control Tab|https://github.com/Barski-lab/biowardrobe/wiki/Basic-Analysis#quality-control-tab]]
 ** [[RNA-Seq|Basic-Analysis#rna-seq]]
 ** [[ChIP-Seq|Basic-Analysis#dna-seq]]
