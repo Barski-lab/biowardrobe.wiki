@@ -34,28 +34,5 @@ On the SRA page pay attention to information about sample and library (green). T
 
 ......................................................................................................................
 
-h2. 3. Find the SRR accession numbers for the experiment
+h2. 3. Find the SRR accession numbers for the experiment and list them in the BioWardrobe's URL field.
 
-Go back to the GEO sample page. 
-Click the link to go to ftp server(red).
-......................................................................................................................
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/geo/geo7.png">
-......................................................................................................................
-
-
-This will take you to the list of folders that contain the data. Left click the folder name. 
-
-......................................................................................................................
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/geo/geo8.png">
-......................................................................................................................
-
-
-
-Right click and copy the link to the .sra file and paste it to the URL field in BioWardrobe. If more than one link is present, copy each link and paste them into the URL field. Separate links with a semicolon (;).
-
-......................................................................................................................
-<img src="https://raw.githubusercontent.com/wiki/Barski-lab/biowardrobe/images/geo/geo5.png">
-......................................................................................................................
-
-IMPORTANT: Link to a file looks like this: ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR771/SRR771228/SRR771228.sra and ends with ".sra"
-Not like this: ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR771/SRR771228 (this is a link to an ftp folder that contains the file).
