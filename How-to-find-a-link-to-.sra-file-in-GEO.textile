@@ -34,7 +34,7 @@ On the SRA page pay attention to information about sample and library (green). T
 
 ......................................................................................................................
 
-h2. 3. Find a link to the .sra file:
+h2. 3. Find the SRR accession numbers for the experiment
 
 Go back to the GEO sample page. 
 Click the link to go to ftp server(red).
