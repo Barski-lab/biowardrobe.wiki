@@ -55,11 +55,15 @@ Select a short name for the experiment. This name will display on the genome bro
 Folders are used to organize data on the browser and to share data between laboratories. Folders can be set up and shared by laboratory-level administrators (see Wardrobe Settings section). If the folder is not selected, the data will be downloaded but not analyzed. You can only select folders that belong to or have been shared with your laboratory. The data can be moved to another folder at any time, but relocating data will affect data visibility for other laboratories.
 ***# Checking the “Share data online?” box will deposit data on the external mirror of the genome browser if it has been set up. (Normally data are deposited on the browser available only on the internal network.)
 *** "Data Source" fieldset: 
-Choose “Download type”. Data can currently be obtained from a “Core facility” (for instance CCHMC sequencing core), the internet (a direct URL to a FASTQ or SRA file) (“Direct link”), or a local file uploaded to the server's shared drive (“Server upload directory”). Non-CCHMC users can only download data via an URL (Direct link). 
+ChoData can currently be obtained from the CCHMC Core facility (CCHMC users only), the internet (a direct URL to a FASTQ or SRA file), GEO/SRA database, or a local file uploaded to the server's shared drive (“Server upload directory”). 
+Also samples already in BioWardrobe can be used as a source of data.
 ***# Core facility: 
-Enter a filename or a code that will allow Wardrobe to find and download the file. Please note that the code needs to be unique (e.g. code such as AB1 will not work if there is also another sample named AB11).
+Enter a filename or a code that will allow Wardrobe to find and download the file. Please note that the code needs to be unique (e.g. code such as AB1 will not work if there is also another sample named AB11). For paired-end samples, please use the common part of file name. For example, if the files are read1_bestChIP.fastq.gz and read2_bestChIP.fastq.gz, please enter "bestChIP".
 ***# Direct link: 
-Please enter a URL for the file. The URL must end with the file name and extension. Wardrobe can process .fastq and .sra files that are uncompressed or compressed with .gz, .bz2, or .zip. Currently, .tgz files cannot be processed. If there are several files (e.g. sequencing data from several lanes), the URLs can be separated by semicolons (;). For paired-end data, the URLs for the first and second FASTQ should be separated by semicolons. *Currently, paired-end data coming from several lanes require manual processing. [[How to upload data from GEO]]
+Please enter a URL for the file. The URL must end with the file name and extension. Wardrobe can process .fastq and .sra files that are uncompressed or compressed with .gz, .bz2, or .zip. Currently, .tgz files cannot be processed. If there are several files (e.g. sequencing data from several lanes), the URLs can be separated by semicolons (;). For paired-end data, the URLs for the first and second FASTQ should be separated by semicolons. *Currently, paired-end data coming from several lanes require manual processing.
+***#Data already in BioWardrobe
+Please put the library # in this field. This can also be used to combine several sequencing runs. For example, to combine fastq files in records 6411, 6425, and 6470, enter "6411 6425 6470" (separated by space) in the URL field.
+[[How to upload data from GEO]]
 [[Dropbox Instructions]]
 
 
